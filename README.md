@@ -15,7 +15,24 @@ I build backend systems, networking libraries, and developer infrastructure for 
 
 ## Projects
 
-### [Network Library](https://github.com/ethandevelopz/network-library)
+### [Momentum](https://github.com/ethandevelopz/momentum)
+
+Physics replication for Roblox. Momentum replicates moving models (props, NPCs, vehicles, projectiles, ragdolls) from a server-authoritative simulation to every client over Luau buffers.
+
+**Up to 30× less network traffic compared to naive RemoteEvent replication in our 500-entity benchmark.**
+
+* Delta compression against acknowledged state
+* Compact quantisation (smallest-three rotations, quantised positions and velocities)
+* Per-player bandwidth budgets and priority scheduling
+* Interest management with a spatial grid
+* Adaptive interpolation and bounded extrapolation
+* Validated client ownership
+* Client-side prediction with server reconciliation
+* Lag compensation (`Raycast`, `QueryRadius`)
+
+### [Network Library](https://github.com/ethandevelopz/network-library) (deprecated)
+
+> **Deprecated:** this library is no longer maintained. Use [Momentum](https://github.com/ethandevelopz/momentum) instead.
 
 A Roblox networking library built around Luau buffers and binary serialization.
 
